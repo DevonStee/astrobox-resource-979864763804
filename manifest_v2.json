@@ -1,0 +1,65 @@
+{
+  "item": {
+    "id": "979864763804",
+    "restype": "watchface",
+    "name": "碎光锦鲤 KOI HALO",
+    "description": "KOI HALO_碎光锦鲤_颗粒光晕_点阵数字\n锦鲤, 点击后变成碎光粒子, 醉后不知天在水，满船清梦压星河\n目前支持小米手环 10 / 11（含 NFC）/ 9 Pro / 10 Pro\n更多动态和息屏效果可以去小红书 @叫我Brin就好 看。",
+    "preview": [
+      "media/00-motion-band10.webp",
+      "media/00-motion-pro.webp",
+      "media/03-devices.png",
+      "media/04-tap.png",
+      "media/05-aod.png"
+    ],
+    "icon": "media/01-icon.png",
+    "cover": "media/02-cover.png",
+    "author": [
+      {
+        "name": "brin",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "在小红书查看动态表盘",
+      "url": "https://xhslink.cn/o/8ierYJqmfrs",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/Koi Halo.bin",
+      "versionCode": 0
+    },
+    "xmb10nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/Koi Halo.bin",
+      "versionCode": 0
+    },
+    "xmb11": {
+      "version": "0.0.0",
+      "file_name": "downloads/Koi Halo.bin",
+      "versionCode": 0
+    },
+    "xmb11nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/Koi Halo.bin",
+      "versionCode": 0
+    },
+    "xmb9p": {
+      "version": "0.0.0",
+      "file_name": "downloads/Koi Halo Pro.bin",
+      "versionCode": 0
+    },
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/Koi Halo Pro.bin",
+      "versionCode": 0
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
