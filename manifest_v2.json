@@ -60,6 +60,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "KOI HALO",
+        "description": "KOI HALO — shattered-light koi, particle halo, dot-matrix digits\nKoi that turn into shattered-light particles when tapped. \"Drunk, I forgot the sky was in the water; a boat full of clear dreams weighs down the river of stars\"\nCurrently supports Xiaomi Smart Band 10 / 11 (incl. NFC) / 9 Pro / 10 Pro\nFor more animations and AOD effects, see Xiaohongshu (RedNote) @叫我Brin就好."
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
