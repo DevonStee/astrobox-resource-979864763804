@@ -64,6 +64,10 @@
       "en": {
         "name": "KOI HALO",
         "description": "KOI HALO — shattered-light koi, particle halo, dot-matrix digits\nKoi that turn into shattered-light particles when tapped. \"Drunk, I forgot the sky was in the water; a boat full of clear dreams weighs down the river of stars\"\nCurrently supports Xiaomi Smart Band 10 / 11 (incl. NFC) / 9 Pro / 10 Pro\nFor more animations and AOD effects, see Xiaohongshu (RedNote) @叫我Brin就好."
+      },
+      "ja": {
+        "name": "光の錦鯉 KOI HALO",
+        "description": "KOI HALO — 砕けた光の錦鯉、粒子の光暈、ドットマトリクスの数字\n錦鯉をタップすると砕けた光の粒子に変わります。「酔うて後 知らず 天の水に在るを、満船の清夢 星河を圧す」\n現在 Xiaomi Smart Band 10 / 11（NFC版含む）/ 9 Pro / 10 Pro に対応しています\nその他の動きや常時表示(AOD)の効果は、小紅書（RedNote）の @叫我Brin就好 でご覧いただけます。"
       }
     },
     "enableAstroBoxCreatorFeatures": true
